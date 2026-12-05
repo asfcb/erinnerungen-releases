@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Erinnerungen</title>
+    <language>de</language>
+    <item>
+      <title>Version 2.0.0</title>
+      <pubDate>Sat, 05 Dec 2026 21:22:17 GMT</pubDate>
+      <sparkle:version>202612052222</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Native Mac-App mit Xcode – 3,7 MB statt 120 MB</li><li>Automatische Updates</li><li>Mitteilungen über das macOS-Mitteilungszentrum</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.0.0.zip" type="application/octet-stream" sparkle:edSignature="XnqXJPGwc+Tk/lUR1ev9nTed8mVemjIEOlh0io4b6BNgsXK7youhCGnFAosskTdeFUmln7lJf/uBxoi4mkhOBQ==" length="1398294"/>
+    </item>
+  </channel>
+</rss>
