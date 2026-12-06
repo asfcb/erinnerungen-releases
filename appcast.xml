@@ -4,6 +4,15 @@
     <title>Erinnerungen</title>
     <language>de</language>
     <item>
+      <title>Version 2.1.0</title>
+      <pubDate>Sun, 06 Dec 2026 09:30:39 GMT</pubDate>
+      <sparkle:version>202612061030</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Neues Widget „Heute fällig“ für den Schreibtisch und die Mitteilungszentrale, in zwei Größen (mittel und groß)</li><li>Zeigt heute fällige und überfällige Aufgaben, überfällige in Rot</li><li>Ein Klick auf eine Aufgabe öffnet sie direkt in der App</li><li>Hinzufügen: Rechtsklick auf den Schreibtisch → „Widgets bearbeiten …“ → „Heute fällig“</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.1.0.zip" type="application/octet-stream" sparkle:edSignature="IZvTgR1IMgeGnl5LEyhtgnbYnhbs/8zZP6+4MVblLLKSfNGAWU0VV38yG52ORO5AdmlEotJYTKCebcvOou1XAA==" length="1581707"/>
+    </item>
+    <item>
       <title>Version 2.0.0</title>
       <pubDate>Sat, 05 Dec 2026 21:22:17 GMT</pubDate>
       <sparkle:version>202612052222</sparkle:version>
