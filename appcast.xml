@@ -4,6 +4,15 @@
     <title>Erinnerungen</title>
     <language>de</language>
     <item>
+      <title>Version 2.2.0</title>
+      <pubDate>Sun, 06 Dec 2026 13:10:47 GMT</pubDate>
+      <sparkle:version>202612061410</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Kalender zeigt nur noch Arbeitswochen (Mo–Fr) mit Kalenderwoche</li><li>Wochenend-Aufgaben erscheinen am Freitag mit „Sa“/„So“</li><li>Aufgaben im Kalender lassen sich direkt abhaken</li><li>Kalender per Maus vergrößern: Griff unter dem Kalender ziehen (bis 6 Wochen, Doppelklick = Monat), Seitenleiste am rechten Rand breiter ziehen</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.2.0.zip" type="application/octet-stream" sparkle:edSignature="RoueV2Votn1B5n5jimR62l65oB4Q9okaDLRDppeBWbT8IEvC20nzKo6Kng1weQdjrb8HMnDnpM3JTUOq6tjcAQ==" length="1583487"/>
+    </item>
+    <item>
       <title>Version 2.1.0</title>
       <pubDate>Sun, 06 Dec 2026 09:30:39 GMT</pubDate>
       <sparkle:version>202612061030</sparkle:version>
