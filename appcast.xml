@@ -4,6 +4,15 @@
     <title>Erinnerungen</title>
     <language>de</language>
     <item>
+      <title>Version 2.4.0</title>
+      <pubDate>Mon, 07 Dec 2026 09:27:58 GMT</pubDate>
+      <sparkle:version>202612071027</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>🎉 Konfetti, wenn die Top-Priorität des Tages erledigt ist</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.4.0.zip" type="application/octet-stream" sparkle:edSignature="uPBViTNhOVReyza4b0bbaJLBzHC4Cmzrkf3uoYhs3575OCddvqk/abXG3lF1hSBDRmdWVD/OQfLgPXOguWGeBQ==" length="1585455"/>
+    </item>
+    <item>
       <title>Version 2.3.0</title>
       <pubDate>Sun, 06 Dec 2026 17:04:32 GMT</pubDate>
       <sparkle:version>202612061804</sparkle:version>
