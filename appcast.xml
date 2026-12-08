@@ -4,6 +4,15 @@
     <title>Erinnerungen</title>
     <language>de</language>
     <item>
+      <title>Version 2.7.0</title>
+      <pubDate>Tue, 08 Dec 2026 08:28:17 GMT</pubDate>
+      <sparkle:version>202612080928</sparkle:version>
+      <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Anhänge: Dateien und Bilder an Aufgaben anheften (Button, aus dem Finder ziehen oder mit ⌘V einfügen)</li><li>Büroklammer und Bildvorschau in der Übersicht</li><li>Anhänge öffnen oder im Finder zeigen</li><li>Titelfeld wächst bei langen Titeln mit</li><li>Details: Datum vor Anhängen</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.7.0.zip" type="application/octet-stream" sparkle:edSignature="YJAoo4qKvlBDS5s6YX5DBuIR4z3X2atnG8DLkOkDi2ZOo5cmHKemaU9Ms0iszhIbZyUciOUn7VbCxc88FTrjCA==" length="1612092"/>
+    </item>
+    <item>
       <title>Version 2.6.0</title>
       <pubDate>Mon, 07 Dec 2026 10:12:04 GMT</pubDate>
       <sparkle:version>202612071111</sparkle:version>
