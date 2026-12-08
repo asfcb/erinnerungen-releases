@@ -4,6 +4,15 @@
     <title>Erinnerungen</title>
     <language>de</language>
     <item>
+      <title>Version 2.7.1</title>
+      <pubDate>Tue, 08 Dec 2026 08:57:38 GMT</pubDate>
+      <sparkle:version>202612080957</sparkle:version>
+      <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Behoben: Neu angelegte Aufgaben wurden nicht angezeigt</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/asfcb/erinnerungen-releases/main/Erinnerungen-2.7.1.zip" type="application/octet-stream" sparkle:edSignature="i+fc28+c6tquVSIQShBoMRp3Gyw4YKLlW06WZqAMXegcOBdofMppWHJVKpoyTzqBYitGwUv1PBHK6Axrnia8Aw==" length="1612134"/>
+    </item>
+    <item>
       <title>Version 2.7.0</title>
       <pubDate>Tue, 08 Dec 2026 08:28:17 GMT</pubDate>
       <sparkle:version>202612080928</sparkle:version>
